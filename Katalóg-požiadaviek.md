@@ -13,3 +13,16 @@ Vyvinutý informačný systém bude slúžiť hvezdárni FMFI UK pri komunikáci
 Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komunikácie s controllerom motorov ktoré ovládajú pohyb teleskopu aby správne sledoval pohyb hviezden oblohy. 
 
 ## 1.3 Definície a skratky
+
+## 1.4 Referencie
+
+## 1.5 Prehľad zvyšnej časti dokumentu
+
+[Kapitola 2](#2) slovne popisuje plánovaný produkt a jeho perspektívu. [Kapitola 3](#3) detailne opisuje požiadavky,
+ktoré musí spĺňať produkt.
+
+# 2 Všeobecný popis {#2}
+
+## 2.1 Perspektíva produktu
+
+Hvezdaren FMFI UK operuje s teleskopom ktoremu po case degraduju suciastky zodpovedne za jeho pohyb. Nie je mozne spravit fotografie s dlhsou uzavierkou kvoli pohybujucim sa hviezdam. Nas "blackbox" ma za ulohu transformovat komunikaciu medzi pocitacom a controllerom pre motory tak aby tuto chybu nuloval. Jeho operacia bude fungovat v dvoch modoch a to manualny a automaticky pomocou kamery nainstalovanej na teleskope.
