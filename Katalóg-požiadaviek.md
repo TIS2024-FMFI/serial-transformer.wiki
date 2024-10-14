@@ -39,6 +39,19 @@ Produkt bude integrovaný do master-slave komunikácie medzi riadiacim procesoro
 
 Dynamická úprava rýchlosti sa bude realizovať buď manuálne prostredníctvom grafického užívateľského rozhrania, kde používateľ môže zadať zmeny pre motory RA a DEC, alebo automaticky na základe údajov z Autoguider kamery. Táto kamera porovnáva snímky oblohy a zisťuje, ako sa obraz pohybuje, čím prispieva k presnej a efektívnej korekcii polohy teleskopu.
 
+
+## 2.3 Používateľské role 
+
+Používateľmi produktu budú výlučne vedci v hvezdárni FMFI UK, ktorí ho budú používať na prácu s riadením rýchlosti krokových motoroch teleskopu.
+
+## 2.4 Všeobecné obmedzenia
+
+Hlavným obmedzením produktu je rýchlosť a oneskorenie pri prijímaní paketov v komunikácii master-slave. Úlohou je nájsť správny časový bod na zastavenie kamery.
+
+## 2.5 Predpoklady a závislosti
+
+Potrebným  predpokladom je, že kamera bude aktívne komunikovať s portom a posielať údaje o svojej pozícii. Taktiež bude potrebné definovať, aké externé zariadenia a softvér budú s produktom komunikovať.
+
 # 3 Špecifické požiadavky {#3}
 
 1. Návrh, zostrojenie zariadenia, pre zachytávanie master-slave komunikácie medzi riadiacim CPU a ostatnými modulmi teleskopu.
