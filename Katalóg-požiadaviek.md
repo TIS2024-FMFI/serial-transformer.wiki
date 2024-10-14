@@ -3,7 +3,7 @@
 ## 1.1 Účel katalógu požiadaviek
 
 Tento dokument vznikol v rámci predmetu "Tvorba informačných systémov" v akademickom roku
-2024/2025 na Fakulte matematiky, fyziky a informatiky Univerzity Komenského v Bratislave. Dokument opisuje všetku požadovanú funkcionalitu vyvíjaného projektu "Serial transformers". Je určený pre riešiteľov projektu, zadávateľa a vyučujúceho predmetu Tvorba Informačných Systémov. Má za cieľ poskytnúť záväznú dohodu o funkčnosti navrhovaného systému medzi zadávateľom a riešiteľmi.
+2024/2025 na Fakulte matematiky, fyziky a informatiky Univerzity Komenského v Bratislave. Dokument opisuje všetku požadovanú funkcionalitu vyvíjaného projektu "Serial transformers". Je určený pre riešiteľov projektu, zadávateľa a vyučujúceho predmetu "Tvorba informačných systémov" a jeho cieľom je poskytnúť záväznú dohodu o funkčnosti navrhovaného systému medzi zadávateľom a riešiteľmi.
 
 ## 1.2 Rozsah produktu
 
