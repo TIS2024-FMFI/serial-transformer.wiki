@@ -30,3 +30,11 @@ ktoré musí spĺňať produkt.
 ## 2.1 Perspektíva produktu
 
 Hvezdaren FMFI UK operuje s teleskopom ktoremu po case degraduju suciastky zodpovedne za jeho pohyb. Nie je mozne spravit fotografie s dlhsou uzavierkou kvoli pohybujucim sa hviezdam. Nas "blackbox" ma za ulohu transformovat komunikaciu medzi pocitacom a controllerom pre motory tak aby tuto chybu nuloval. Jeho operacia bude fungovat v dvoch modoch a to manualny a automaticky pomocou kamery nainstalovanej na teleskope.
+
+# 3 Špecifické požiadavky {#3}
+
+1. Návrh, zostrojenie zariadenia, pre zachytávanie master-slave komunikácie medzi riadiacim CPU a ostatnými modulmi teleskopu.
+2. Zameranie sa na odchytávanie telegramov ovládajúcich krokové motory pohybu teleskopu, RA a DEC.
+3. Navrhnutie softvéru pre zariadenie, ktorý bude dynamicky upravovať rýchlosť pohybu krokových motorov.
+4. Možnosť manuálnej úpravy rýchlosti pohybu krokových motorov v softvéri.
+5. Komunikácia s Autoguider kamerou pre automatické dynamické upravovanie rýchlosti pohybu krokových motorov.
