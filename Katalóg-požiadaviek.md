@@ -7,7 +7,7 @@ Tento dokument vznikol v rámci predmetu "Tvorba informačných systémov" v aka
 
 ## 1.2 Rozsah produktu
 
-Vyvinutý informačný systém bude pripojený do komunikačného rozhrania medzi riadiacim počítačom a krokovými motormi teleskopu v hvezdárni FMFI UK. Hlavnou úlohou systému bude transformácia sériovej komunikácie tak, aby umožňovala dynamické úpravy rýchlosti motorov teleskopu, čím sa kompenzuje degradácia hardvéru a zabezpečí presnejšie sledovanie nočnej oblohy.
+Vyvinutý informačný systém bude pripojený do komunikačného rozhrania medzi riadiacim počítačom a krokovými motormi teleskopu v hvezdárni FMFI UK. Hlavnou úlohou systému bude transformácia sériovej komunikácie tak, aby umožňovala dynamické úpravy rýchlosti motorov teleskopu, čím sa kompenzuje degradácia hardvéru a zabezpečí presnejšie sledovanie nočnej oblohy. Tieto úpravy budú vykonávané na základe špecifických pravidiel definovaných v konfiguračnom súbore.
 
 ## 1.3 Definície a skratky
 * produkt - výsledné zariadenie, spĺňajúce stanovené požiadavky
