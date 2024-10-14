@@ -29,7 +29,9 @@ ktoré musí spĺňať produkt.
 
 ## 2.1 Perspektíva produktu
 
-Hvezdaren FMFI UK operuje s teleskopom ktoremu po case degraduju suciastky zodpovedne za jeho pohyb. Nie je mozne spravit fotografie s dlhsou uzavierkou kvoli pohybujucim sa hviezdam. Nas "blackbox" ma za ulohu transformovat komunikaciu medzi pocitacom a controllerom pre motory tak aby tuto chybu nuloval. Jeho operacia bude fungovat v dvoch modoch a to manualny a automaticky pomocou kamery nainstalovanej na teleskope.
+Hvezdáreň FMFI UK prevádzkuje teleskop, ktorého súčiastky zodpovedné za pohyb časom degradujú, čo vedie k problémom pri snímaní fotografií s dlhšou uzávierkou kvôli pohybujúcim sa hviezdam. Naším cieľom je vyvinúť "blackbox", ktorý bude transformovať komunikáciu medzi riadiacim počítačom a controllerom motorov. Tento systém bude eliminovať chyby spojené s pohybom teleskopu a zabezpečí presné sledovanie hviezdnej oblohy.
+
+Produkt bude fungovať v dvoch režimoch: manuálnom, kde používateľ môže priamo zasahovať do nastavení rýchlosti pohybu motorov, a automatickom, v ktorom bude nainštalovaná kamera na teleskope neustále sledovať pohyb oblohy a prispôsobovať rýchlosť motorov podľa aktuálnych podmienok. Týmto prístupom sa zvýši kvalita snímok a efektivita pozorovania v hvezdárni.
 
 ## 2.2 Funkcie produktu {#funkcie}
 
