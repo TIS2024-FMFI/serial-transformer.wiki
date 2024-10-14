@@ -7,9 +7,7 @@ Tento dokument vznikol v rámci predmetu "Tvorba informačných systémov" v aka
 
 ## 1.2 Rozsah produktu
 
-Vyvinutý informačný systém bude slúžiť hvezdárni FMFI UK pri komunikácii s teleskopom.
-
-Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komunikácie s controllerom motorov ktoré ovládajú pohyb teleskopu aby správne sledoval pohyb hviezdnej oblohy. 
+Vyvinutý informačný systém bude pripojený do komunikačného rozhrania medzi riadiacim počítačom a krokovými motormi teleskopu v hvezdárni FMFI UK. Hlavnou úlohou systému bude transformácia sériovej komunikácie tak, aby umožňovala dynamické úpravy rýchlosti motorov teleskopu, čím sa kompenzuje degradácia hardvéru a zabezpečí presnejšie sledovanie nočnej oblohy.
 
 ## 1.3 Definície a skratky
 * produkt - výsledné zariadenie, spĺňajúce stanovené požiadavky
