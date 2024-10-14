@@ -13,6 +13,10 @@ Vyvinutý informačný systém bude slúžiť hvezdárni FMFI UK pri komunikáci
 Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komunikácie s controllerom motorov ktoré ovládajú pohyb teleskopu aby správne sledoval pohyb hviezden oblohy. 
 
 ## 1.3 Definície a skratky
+* produkt - výsledné zariadenie, spĺňajúce stanovené požiadavky
+* RA - right ascension, pohyb v smere východ-západ, zemepisná dĺžka
+* DEC - declination, pohyb v smere sever-juh, zemepisná šírka
+* telegram - packet komunikacie
 
 ## 1.4 Referencie
 
