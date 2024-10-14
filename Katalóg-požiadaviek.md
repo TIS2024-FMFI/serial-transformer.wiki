@@ -10,7 +10,7 @@ požiadaviek medzi zadávateľom a riešiteľmi.
 
 Vyvinutý informačný systém bude slúžiť hvezdárni FMFI UK pri komunikácii s teleskopom.
 
-Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komunikácie s controllerom motorov ktoré ovládajú pohyb teleskopu aby správne sledoval pohyb hviezden oblohy. 
+Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komunikácie s controllerom motorov ktoré ovládajú pohyb teleskopu aby správne sledoval pohyb hviezdnej oblohy. 
 
 ## 1.3 Definície a skratky
 * produkt - výsledné zariadenie, spĺňajúce stanovené požiadavky
