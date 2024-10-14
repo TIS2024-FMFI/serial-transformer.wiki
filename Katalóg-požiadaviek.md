@@ -22,8 +22,7 @@ Vyvinutý informačný systém bude pripojený do komunikačného rozhrania medz
 
 ## 1.5 Prehľad zvyšnej časti dokumentu
 
-[Kapitola 2](#2) slovne popisuje plánovaný produkt a jeho perspektívu. [Kapitola 3](#3) detailne opisuje požiadavky,
-ktoré musí spĺňať produkt.
+V druhej kapitole nazvanej “Všeobecný popis” je poskytnutý základný prehľad o produkte, jeho perspektíve a funkciách, ktoré podporujú efektívnu komunikáciu s teleskopom. Tretia kapitola s názvom “Špecifické požiadavky” detailne popisuje technické a funkčné požiadavky, ktoré musí systém splniť.
 
 # 2 Všeobecný popis {#2}
 
