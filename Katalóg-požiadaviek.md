@@ -17,6 +17,7 @@ Produkt má za úlohu predovšetkým zabezpečiť transformáciu sériovej komun
 * RA - right ascension, pohyb v smere východ-západ, zemepisná dĺžka
 * DEC - declination, pohyb v smere sever-juh, zemepisná šírka
 * telegram - packet komunikacie
+* GUI - grafické používateľské rozhranie
 
 ## 1.4 Referencie
 
@@ -30,6 +31,15 @@ ktoré musí spĺňať produkt.
 ## 2.1 Perspektíva produktu
 
 Hvezdaren FMFI UK operuje s teleskopom ktoremu po case degraduju suciastky zodpovedne za jeho pohyb. Nie je mozne spravit fotografie s dlhsou uzavierkou kvoli pohybujucim sa hviezdam. Nas "blackbox" ma za ulohu transformovat komunikaciu medzi pocitacom a controllerom pre motory tak aby tuto chybu nuloval. Jeho operacia bude fungovat v dvoch modoch a to manualny a automaticky pomocou kamery nainstalovanej na teleskope.
+
+## 2.2 Funkcie produktu {#funkcie}
+
+Produkt bude pripojený do master-slave komunikácie medzi riadiacim CPU a modulmi teleskopu. Jeho úlohou bude vedieť vyfiltrovať spomedzi 
+prebiehajúcej komunikácie telegramy, ktoré ovládajú krokové motory pre RA a DEC. Následne bude treba dynamicky upraviť rýchlosť pohybu 
+jednotlivých krokových motorov, aby bol teleskop schopný byť zameraný na jednu určitú časť nočnej oblohy a vykonať snímku.
+
+Dynamická úprava rýchlosti bude vykonávaná pomocou GUI, kde použivateľ zadá zmenu pre jednotlivé RA a DEC krokové motory, alebo 
+automaticky za pomoci komunikácie s Autoguider kamerou, ktorá porovnáva snímky oblohy a z toho zisťuje ako obraz ubieha.
 
 # 3 Špecifické požiadavky {#3}
 
