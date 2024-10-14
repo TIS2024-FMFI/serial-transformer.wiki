@@ -38,7 +38,7 @@ Produkt bude pripojený do master-slave komunikácie medzi riadiacim CPU a modul
 prebiehajúcej komunikácie telegramy, ktoré ovládajú krokové motory pre RA a DEC. Následne bude treba dynamicky upraviť rýchlosť pohybu 
 jednotlivých krokových motorov, aby bol teleskop schopný byť zameraný na jednu určitú časť nočnej oblohy a vykonať snímku.
 
-Dynamická úprava rýchlosti bude vykonávaná pomocou GUI, kde použivateľ zadá zmenu pre jednotlivé RA a DEC krokové motory, alebo 
+Dynamická úprava rýchlosti bude vykonávaná manuálne pomocou GUI, kde použivateľ zadá zmenu pre jednotlivé RA a DEC krokové motory, alebo 
 automaticky za pomoci komunikácie s Autoguider kamerou, ktorá porovnáva snímky oblohy a z toho zisťuje ako obraz ubieha.
 
 # 3 Špecifické požiadavky {#3}
