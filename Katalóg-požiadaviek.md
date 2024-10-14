@@ -17,6 +17,8 @@ Vyvinutý informačný systém bude pripojený do komunikačného rozhrania medz
 * GUI - grafické používateľské rozhranie
 
 ## 1.4 Referencie
+* Github repozitár projektu - [Serial Transformer](https://github.com/TIS2024-FMFI/serial-transformer)
+* Stránka predmetu - [Tvorba informačných systémov](https://dai.fmph.uniba.sk/w/Course:Information_Systems_Development/sk)
 
 ## 1.5 Prehľad zvyšnej časti dokumentu
 
