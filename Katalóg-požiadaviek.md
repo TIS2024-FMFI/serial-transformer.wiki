@@ -35,12 +35,9 @@ Produkt bude fungovať v dvoch režimoch: manuálnom, kde používateľ môže p
 
 ## 2.2 Funkcie produktu {#funkcie}
 
-Produkt bude pripojený do master-slave komunikácie medzi riadiacim CPU a modulmi teleskopu. Jeho úlohou bude vedieť vyfiltrovať spomedzi 
-prebiehajúcej komunikácie telegramy, ktoré ovládajú krokové motory pre RA a DEC. Následne bude treba dynamicky upraviť rýchlosť pohybu 
-jednotlivých krokových motorov, aby bol teleskop schopný byť zameraný na jednu určitú časť nočnej oblohy a vykonať snímku.
+Produkt bude integrovaný do master-slave komunikácie medzi riadiacim procesorom a modulmi teleskopu. Jeho hlavnou úlohou bude filtrovať príkazy z prebiehajúcej komunikácie, ktoré ovládajú krokové motory pre osy RA a DEC. Na základe týchto filtrov bude systém dynamicky upravovať rýchlosť pohybu jednotlivých krokových motorov, čím umožní teleskopu presne sledovať vybranú časť nočnej oblohy a zachytiť snímku.
 
-Dynamická úprava rýchlosti bude vykonávaná manuálne pomocou GUI, kde použivateľ zadá zmenu pre jednotlivé RA a DEC krokové motory, alebo 
-automaticky za pomoci komunikácie s Autoguider kamerou, ktorá porovnáva snímky oblohy a z toho zisťuje ako obraz ubieha.
+Dynamická úprava rýchlosti sa bude realizovať buď manuálne prostredníctvom grafického užívateľského rozhrania, kde používateľ môže zadať zmeny pre motory RA a DEC, alebo automaticky na základe údajov z Autoguider kamery. Táto kamera porovnáva snímky oblohy a zisťuje, ako sa obraz pohybuje, čím prispieva k presnej a efektívnej korekcii polohy teleskopu.
 
 # 3 Špecifické požiadavky {#3}
 
