@@ -54,8 +54,9 @@ Potrebným  predpokladom je, že kamera bude aktívne komunikovať s portom a po
 
 # 3 Špecifické požiadavky {#3}
 
-1. Návrh, zostrojenie zariadenia, pre zachytávanie master-slave komunikácie medzi riadiacim CPU a ostatnými modulmi teleskopu.
-2. Zameranie sa na odchytávanie telegramov ovládajúcich krokové motory pohybu teleskopu, RA a DEC.
-3. Navrhnutie softvéru pre zariadenie, ktorý bude dynamicky upravovať rýchlosť pohybu krokových motorov.
-4. Možnosť manuálnej úpravy rýchlosti pohybu krokových motorov v softvéri.
-5. Komunikácia s Autoguider kamerou pre automatické dynamické upravovanie rýchlosti pohybu krokových motorov.
+1. Používateľ bude môcť nastaviť konštantu zrýchlenia, resp. spomalenia teleskopu.
+2. Konštanta zrýchlenia spomalenia sa bude dať nastaviť ručne v konfiguračnom súbore PC softvéru alebo v dialógovom okne PC softvéru po vyžiadaní takejto možnosti z menu programu.
+3. Používateľ bude môcť prepnúť medzi manuálnych konfigurovateľným módom a automatickým módom pomocou Autoguider kamery.
+4. Pri manuálnom móde bude "blackbox" transformovať komunikáciu podľa nastavenej konštanty.
+5. Pri automatickom móde bude "blackbox" transformovať komunikáciu podľa údajov z Autoguider kamery.
+
