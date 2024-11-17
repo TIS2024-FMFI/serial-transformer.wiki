@@ -68,13 +68,12 @@ Potrebným predpokladom je, že externý softvér komunikujúci s autoguider kam
 4. Systém bude navrhnutý tak, aby pokročilý používateľ vedel pridať nový transformačný modul bez toho, aby musel meniť iné časti kódu.
 5. Dodaný systém bude obsahovať dva tranformačné moduly - špecifický pre úpravu _right ascension_ teleskopu a univerzálny transformujúci pakety podľa regulárneho výrazu.
 6. Používateľ bude môcť vybrať z dostupných transformačných modulov, ktorý z nich sa má používať.
-7. Zariadenie bude mať fyzický prepínač, ktorým sa bude dať prepnúť do bypass módu, v ktorom sa všetka komunikácia priamo preposiela zo vstupu na výstup.
-8. Aj keď je zariadenie fyzickým prepínačom nastavené v režime transformácie paketov (opak bypass módu), je možné ho nastavením PC softvéru prepnúť do bypass módu. To môže byť užitočné pri ovládaní teleskopu na diaľku vzdialeným pripojením pracovnej plochy.
-9. Systém je možné softvérovo "resetnúť" samostatným fyzickým tlačidlom na zariadení i tlačidlom v rozhraní PC softvéru. Reset by nemal spôsobiť skutočný reset riadiacej jednotky v zariadení, ale vynulovanie všetkých akumulovaných premenných, ktoré transformačné moduly využívajú.
-10. PC softvér zobrazuje v akom móde je zariadenie prepnuté a ktorý transformačný modul je zvolený.
-11. Všetky nastavenia vrátane nastavení transformačných modulov bude môcť používateľ robiť aj priamym editovaním konfiguračného súboru aj v grafickom rozhraní PC softvéru.
-12. Základná konfigurácia sa bude vykonávať v základnom okne rozhrania PC softvéru a každý transformačný modul bude mať svoje vlastné okno (druh okna) pre svoju konfiguráciu a priebežné zobrazovanie svojich špecifických informácií. 
-13. Systém funguje neprerušovanie nezávisle od toho, či je PC softvér spustený a či je zobrazené iba základné okno, alebo aj okno aktívneho transformačného modulu.
+7. Zariadenie bude mať softvérový prepínač, ktorým sa bude dať prepnúť do bypass módu, v ktorom sa všetka komunikácia priamo preposiela zo vstupu na výstup. To môže byť užitočné pri ovládaní teleskopu na diaľku vzdialeným pripojením pracovnej plochy.
+8. Systém je možné softvérovo "resetnúť" samostatným fyzickým tlačidlom na zariadení i tlačidlom v rozhraní PC softvéru. Reset by nemal spôsobiť skutočný reset riadiacej jednotky v zariadení, ale vynulovanie všetkých akumulovaných premenných, ktoré transformačné moduly využívajú.
+9. PC softvér zobrazuje v akom móde je zariadenie prepnuté a ktorý transformačný modul je zvolený.
+10. Všetky nastavenia vrátane nastavení transformačných modulov bude môcť používateľ robiť aj priamym editovaním konfiguračného súboru aj v grafickom rozhraní PC softvéru.
+11. Základná konfigurácia sa bude vykonávať v základnom okne rozhrania PC softvéru a každý transformačný modul bude mať svoje vlastné okno (druh okna) pre svoju konfiguráciu a priebežné zobrazovanie svojich špecifických informácií. 
+12. Systém funguje neprerušovanie nezávisle od toho, či je PC softvér spustený a či je zobrazené iba základné okno, alebo aj okno aktívneho transformačného modulu.
 
 ## 3.2. Transformačný modul pre teleskop
 
