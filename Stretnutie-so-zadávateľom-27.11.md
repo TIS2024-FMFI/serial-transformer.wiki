@@ -1,5 +1,5 @@
-Dátum : 27.11.2024
-Účastníci: Ivana Bekešová, Andrej Nagy, Zdenko Németh, Mykola Shulhin, Paulech Tomáš, Zigo Matej, Zigo Pavol, Galád Adrián
+* Dátum : 27.11.2024
+* Účastníci: Ivana Bekešová, Andrej Nagy, Zdenko Németh, Mykola Shulhin, Paulech Tomáš, Zigo Matej, Zigo Pavol, Galád Adrián
 
 ## Agenda
 * odprezentovať návrh používateľského rozhrania
